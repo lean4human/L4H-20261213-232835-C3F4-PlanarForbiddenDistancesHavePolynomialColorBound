@@ -26,7 +26,7 @@ Location: Section I, item 5, final paragraph before Section II. The definition s
 
 Paul Erdős posed the conjecture. The finite formulation uses the coloring compactness theorem of N. G. de Bruijn and Paul Erdős. Eric Naslund records the planar lattice lower bound, and Abrams and Johnson record the product-coloring inequality. James Davies obtains an exponential lower bound for ordinary colorings in dimensions at least four and records the known planar bounds.
 
-Previous manuscript commit: `d6acc50d2ef91d1648d220ffeaabc489f6195d9a`
+Previous manuscript commit: `6dfe101d133e57f0c8b5338d0952aa574e3857f3`
 
 ## 中文题名
 
@@ -50,6 +50,14 @@ $$
 ## 中文来源说明
 
 Paul Erdős，《我最希望看到解决的组合问题》，Combinatorica 第 1 卷（1981 年），第 25–42 页。第 I 节第 27–28 页，猜想见第 28 页页首。
+
+## Mathematical value
+
+A proof would bound the worst-case number of colors uniformly over all choices of forbidden distances by a polynomial in their number. A disproof would show that for each fixed nonnegative integer exponent, finite distance graphs on points in the Euclidean plane can require more colors than the number of forbidden distances raised to that exponent, with arbitrarily large numbers of forbidden distances.
+
+## 中文价值说明
+
+证明将为任意禁用距离集合给出统一的多项式颜色数上界。否证将给出有限平面距离图，说明对任何固定指数，都有任意大的禁用距离个数使该上界失效。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
