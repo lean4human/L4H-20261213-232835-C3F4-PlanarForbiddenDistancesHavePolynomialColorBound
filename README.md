@@ -18,6 +18,39 @@ Paul Erdős, On the combinatorial problems which I would most like to see solved
 
 Distances are Euclidean. The forbidden set $A \subset (0,\infty)$ has exactly $r$ elements. There is no measurability requirement on the color classes. The constants $C$ and $r_0$ are independent of $r$, $A$ and $P$. The finite and whole-plane versions are equivalent by the de Bruijn–Erdős coloring compactness theorem.
 
+## Source attribution
+
+Authors: Paul Erdős
+
+Location: Section I, item 5, final paragraph before Section II. The definition starts on journal p. 27 and the growth question and the polynomial conjecture appear at the top of p. 28.
+
+Paul Erdős posed the conjecture. The finite formulation uses the coloring compactness theorem of N. G. de Bruijn and Paul Erdős. Eric Naslund records the planar lattice lower bound, and Abrams and Johnson record the product-coloring inequality. James Davies obtains an exponential lower bound for ordinary colorings in dimensions at least four and records the known planar bounds.
+
+Previous manuscript commit: `d6acc50d2ef91d1648d220ffeaabc489f6195d9a`
+
+## 中文题名
+
+Erdős 第 706 题：平面禁用多种距离时的色数多项式上界
+
+## 中文题面
+
+给定正整数 $r$，对每个由 $r$ 个不同正实数组成的禁用距离集合 $A$，给欧氏平面着色，要求距离属于 $A$ 的任意两点异色。记 $L_2(r)$ 为所需最少颜色数在所有这类 $A$ 上的最大值。
+
+Erdős 猜想 $L_2(r)$ 关于 $r$ 有多项式上界。是否存在绝对整数指数 $C \ge 0$ 和整数阈值 $r_0 \ge 1$，使下式对所有整数 $r \ge r_0$ 成立？
+$$
+L_2(r) \le r^C
+$$
+
+等价地，对每个这样的 $r$ 和每个满足条件的 $A$，任意有限点集 $P \subset \mathbb{R}^2$ 是否都能用至多 $r^C$ 种颜色着色，使 $P$ 中距离属于 $A$ 的任意两点异色？
+
+## 中文假设
+
+距离采用欧氏距离，禁用距离集合 $A \subset (0,\infty)$ 恰有 $r$ 个元素。颜色类可以是任意集合。常数 $C$ 和 $r_0$ 与 $r$、$A$ 和 $P$ 无关。有限点集表述与整个平面的表述由 de Bruijn–Erdős 着色紧致性定理等价。
+
+## 中文来源说明
+
+Paul Erdős，《我最希望看到解决的组合问题》，Combinatorica 第 1 卷（1981 年），第 25–42 页。第 I 节第 27–28 页，猜想见第 28 页页首。
+
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
 # Lean4Human Proof Workspace
